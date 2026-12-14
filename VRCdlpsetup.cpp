@@ -1,1 +1,645 @@
-I2RlZmluZSBOT01JTk1BWAojaW5jbHVkZSA8d2luZG93cy5oPgojaW5jbHVkZSA8d2luaHR0cC5oPgojaW5jbHVkZSA8YmNyeXB0Lmg+CgojaW5jbHVkZSA8YWxnb3JpdGhtPgojaW5jbHVkZSA8Y2hyb25vPgojaW5jbHVkZSA8Y3N0ZGlvPgojaW5jbHVkZSA8Y3djaGFyPgojaW5jbHVkZSA8Y3djdHlwZT4KI2luY2x1ZGUgPGZpbGVzeXN0ZW0+CiNpbmNsdWRlIDxmc3RyZWFtPgojaW5jbHVkZSA8c3RyaW5nPgojaW5jbHVkZSA8dmVjdG9yPgoKI3ByYWdtYSBjb21tZW50KGxpYiwgIndpbmh0dHAubGliIikKI3ByYWdtYSBjb21tZW50KGxpYiwgImJjcnlwdC5saWIiKQojcHJhZ21hIGNvbW1lbnQobGliLCAidXNlcjMyLmxpYiIpCgpuYW1lc3BhY2UgZnMgPSBzdGQ6OmZpbGVzeXN0ZW07CgpuYW1lc3BhY2UgewoKY29uc3RleHByIHdjaGFyX3Qga1VzZXJBZ2VudFtdID0gTCJWUkNkbHBzZXR1cC8xLjEiOwpjb25zdGV4cHIgd2NoYXJfdCBrVXBkYXRlTXV0ZXhOYW1lW10gPSBMIkxvY2FsXFxWUkNkbHBVcGRhdGVNdXRleCI7CmNvbnN0ZXhwciB3Y2hhcl90IGtCZ1VwZGF0ZUZsYWdbXSA9IEwiLS12cmNkbHAtYmctdXBkYXRlIjsKY29uc3RleHByIFVMT05HTE9ORyBrT25lSG91cjEwMG5zID0gMzYwMDAwMDAwMDBVTEw7CmNvbnN0ZXhwciBVTE9OR0xPTkcga09uZURheTEwMG5zID0gODY0MDAwMDAwMDAwVUxMOwoKc3RydWN0IFdpbkh0dHBIYW5kbGUgewogICAgSElOVEVSTkVUIGggPSBudWxscHRyOwogICAgV2luSHR0cEhhbmRsZSgpID0gZGVmYXVsdDsKICAgIGV4cGxpY2l0IFdpbkh0dHBIYW5kbGUoSElOVEVSTkVUIGhhbmRsZSkgOiBoKGhhbmRsZSkge30KICAgIH5XaW5IdHRwSGFuZGxlKCkgewogICAgICAgIGlmIChoKSBXaW5IdHRwQ2xvc2VIYW5kbGUoaCk7CiAgICB9CiAgICBXaW5IdHRwSGFuZGxlKGNvbnN0IFdpbkh0dHBIYW5kbGUmKSA9IGRlbGV0ZTsKICAgIFdpbkh0dHBIYW5kbGUmIG9wZXJhdG9yPShjb25zdCBXaW5IdHRwSGFuZGxlJikgPSBkZWxldGU7CiAgICBleHBsaWNpdCBvcGVyYXRvciBib29sKCkgY29uc3QgeyByZXR1cm4gaCAhPSBudWxscHRyOyB9Cn07CgpzdHJ1Y3QgV2luSGFuZGxlIHsKICAgIEhBTkRMRSBoID0gbnVsbHB0cjsKICAgIFdpbkhhbmRsZSgpID0gZGVmYXVsdDsKICAgIGV4cGxpY2l0IFdpbkhhbmRsZShIQU5ETEUgaGFuZGxlKSA6IGgoaGFuZGxlKSB7fQogICAgfldpbkhhbmRsZSgpIHsKICAgICAgICBpZiAoaCAmJiBoICE9IElOVkFMSURfSEFORExFX1ZBTFVFKSBDbG9zZUhhbmRsZShoKTsKICAgIH0KICAgIFdpbkhhbmRsZShjb25zdCBXaW5IYW5kbGUmKSA9IGRlbGV0ZTsKICAgIFdpbkhhbmRsZSYgb3BlcmF0b3I9KGNvbnN0IFdpbkhhbmRsZSYpID0gZGVsZXRlOwogICAgZXhwbGljaXQgb3BlcmF0b3IgYm9vbCgpIGNvbnN0IHsgcmV0dXJuIGggIT0gbnVsbHB0ciAmJiBoICE9IElOVkFMSURfSEFORExFX1ZBTFVFOyB9Cn07Cgpib29sIG50T2soTlRTVEFUVVMgc3RhdHVzKSB7CiAgICByZXR1cm4gc3RhdHVzID49IDA7Cn0KCmZzOjpwYXRoIGdldEV4ZVBhdGgoKSB7CiAgICBzdGQ6OndzdHJpbmcgYnVmKE1BWF9QQVRILCBMJ1wwJyk7CiAgICB3aGlsZSAodHJ1ZSkgewogICAgICAgIERXT1JEIGxlbiA9IEdldE1vZHVsZUZpbGVOYW1lVyhudWxscHRyLCBidWYuZGF0YSgpLCBzdGF0aWNfY2FzdDxEV09SRD4oYnVmLnNpemUoKSkpOwogICAgICAgIGlmIChsZW4gPT0gMCkgcmV0dXJuIHt9OwogICAgICAgIGlmIChsZW4gPCBidWYuc2l6ZSgpIC0gMSkgewogICAgICAgICAgICBidWYucmVzaXplKGxlbik7CiAgICAgICAgICAgIHJldHVybiBmczo6cGF0aChidWYpOwogICAgICAgIH0KICAgICAgICBpZiAoYnVmLnNpemUoKSA+PSAzMjc2OCkgcmV0dXJuIHt9OwogICAgICAgIGJ1Zi5yZXNpemUoYnVmLnNpemUoKSAqIDIpOwogICAgfQp9Cgpib29sIGZpbGVFeGlzdHMoY29uc3QgZnM6OnBhdGgmIHApIHsKICAgIHN0ZDo6ZXJyb3JfY29kZSBlYzsKICAgIHJldHVybiBmczo6aXNfcmVndWxhcl9maWxlKHAsIGVjKTsKfQoKc3RkOjp3c3RyaW5nIHF1b3RlQXJnKGNvbnN0IHN0ZDo6d3N0cmluZyYgcykgewogICAgaWYgKHMuZmluZF9maXJzdF9vZihMIiBcdFwiIikgPT0gc3RkOjp3c3RyaW5nOjpucG9zKSB7CiAgICAgICAgcmV0dXJuIHM7CiAgICB9CiAgICBzdGQ6OndzdHJpbmcgb3V0ID0gTCJcIiI7CiAgICBzaXplX3QgYmFja3NsYXNoZXMgPSAwOwogICAgZm9yICh3Y2hhcl90IGMgOiBzKSB7CiAgICAgICAgaWYgKGMgPT0gTCdcXCcpIHsKICAgICAgICAgICAgYmFja3NsYXNoZXMrKzsKICAgICAgICB9IGVsc2UgaWYgKGMgPT0gTCciJykgewogICAgICAgICAgICBvdXQuYXBwZW5kKGJhY2tzbGFzaGVzICogMiArIDEsIEwnXFwnKTsKICAgICAgICAgICAgb3V0LnB1c2hfYmFjayhMJyInKTsKICAgICAgICAgICAgYmFja3NsYXNoZXMgPSAwOwogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIG91dC5hcHBlbmQoYmFja3NsYXNoZXMsIEwnXFwnKTsKICAgICAgICAgICAgb3V0LnB1c2hfYmFjayhjKTsKICAgICAgICAgICAgYmFja3NsYXNoZXMgPSAwOwogICAgICAgIH0KICAgIH0KICAgIG91dC5hcHBlbmQoYmFja3NsYXNoZXMgKiAyLCBMJ1xcJyk7CiAgICBvdXQucHVzaF9iYWNrKEwnIicpOwogICAgcmV0dXJuIG91dDsKfQoKc3RkOjp3c3RyaW5nIHV0ZjhUb1dpZGUoY29uc3Qgc3RkOjpzdHJpbmcmIHMpIHsKICAgIGlmIChzLmVtcHR5KCkpIHJldHVybiB7fTsKICAgIGludCBsZW4gPSBNdWx0aUJ5dGVUb1dpZGVDaGFyKENQX1VURjgsIDAsIHMuZGF0YSgpLCBzdGF0aWNfY2FzdDxpbnQ+KHMuc2l6ZSgpKSwgbnVsbHB0ciwgMCk7CiAgICBpZiAobGVuIDw9IDApIHJldHVybiB7fTsKICAgIHN0ZDo6d3N0cmluZyBvdXQoc3RhdGljX2Nhc3Q8c2l6ZV90PihsZW4pLCBMJ1wwJyk7CiAgICBNdWx0aUJ5dGVUb1dpZGVDaGFyKENQX1VURjgsIDAsIHMuZGF0YSgpLCBzdGF0aWNfY2FzdDxpbnQ+KHMuc2l6ZSgpKSwgb3V0LmRhdGEoKSwgbGVuKTsKICAgIHJldHVybiBvdXQ7Cn0KCnN0ZDo6c3RyaW5nIHRvTG93ZXJBc2NpaShzdGQ6OnN0cmluZyBzKSB7CiAgICBzdGQ6OnRyYW5zZm9ybShzLmJlZ2luKCksIHMuZW5kKCksIHMuYmVnaW4oKSwgW10odW5zaWduZWQgY2hhciBjKSB7CiAgICAgICAgcmV0dXJuIChjID49ICdBJyAmJiBjIDw9ICdaJykgPyBzdGF0aWNfY2FzdDxjaGFyPihjIC0gJ0EnICsgJ2EnKSA6IHN0YXRpY19jYXN0PGNoYXI+KGMpOwogICAgfSk7CiAgICByZXR1cm4gczsKfQoKYm9vbCBodHRwR2V0VG9TdHJpbmcoY29uc3Qgc3RkOjp3c3RyaW5nJiBob3N0LCBjb25zdCBzdGQ6OndzdHJpbmcmIHBhdGgsIHN0ZDo6c3RyaW5nJiBvdXQpIHsKICAgIG91dC5jbGVhcigpOwogICAgV2luSHR0cEhhbmRsZSBzZXNzaW9uKFdpbkh0dHBPcGVuKAogICAgICAgIGtVc2VyQWdlbnQsCiAgICAgICAgV0lOSFRUUF9BQ0NFU1NfVFlQRV9ERUZBVUxUX1BST1hZLAogICAgICAgIFdJTkhUVFBfTk9fUFJPWFlfTkFNRSwKICAgICAgICBXSU5IVFRQX05PX1BST1hZX0JZUEFTUywKICAgICAgICAwKSk7CiAgICBpZiAoIXNlc3Npb24pIHJldHVybiBmYWxzZTsKCiAgICBXaW5IdHRwU2V0VGltZW91dHMoc2Vzc2lvbi5oLCAzMDAwLCAzMDAwLCA1MDAwLCA1MDAwKTsKCiAgICBXaW5IdHRwSGFuZGxlIGNvbm5lY3QoV2luSHR0cENvbm5lY3Qoc2Vzc2lvbi5oLCBob3N0LmNfc3RyKCksIElOVEVSTkVUX0RFRkFVTFRfSFRUUFNfUE9SVCwgMCkpOwogICAgaWYgKCFjb25uZWN0KSByZXR1cm4gZmFsc2U7CgogICAgV2luSHR0cEhhbmRsZSByZXF1ZXN0KFdpbkh0dHBPcGVuUmVxdWVzdCgKICAgICAgICBjb25uZWN0LmgsIEwiR0VUIiwgcGF0aC5jX3N0cigpLAogICAgICAgIG51bGxwdHIsIFdJTkhUVFBfTk9fUkVGRVJFUiwgV0lOSFRUUF9ERUZBVUxUX0FDQ0VQVF9UWVBFUywgV0lOSFRUUF9GTEFHX1NFQ1VSRSkpOwogICAgaWYgKCFyZXF1ZXN0KSByZXR1cm4gZmFsc2U7CgogICAgRFdPUkQgcmVkaXJlY3RQb2xpY3kgPSBXSU5IVFRQX09QVElPTl9SRURJUkVDVF9QT0xJQ1lfRElTQUxMT1dfSFRUUFNfVE9fSFRUUDsKICAgIFdpbkh0dHBTZXRPcHRpb24ocmVxdWVzdC5oLCBXSU5IVFRQX09QVElPTl9SRURJUkVDVF9QT0xJQ1ksICZyZWRpcmVjdFBvbGljeSwgc2l6ZW9mKHJlZGlyZWN0UG9saWN5KSk7CgogICAgaWYgKCFXaW5IdHRwU2VuZFJlcXVlc3QocmVxdWVzdC5oLCBXSU5IVFRQX05PX0FERElUSU9OQUxfSEVBREVSUywgMCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIFdJTkhUVFBfTk9fUkVRVUVTVF9EQVRBLCAwLCAwLCAwKSkgewogICAgICAgIHJldHVybiBmYWxzZTsKICAgIH0KICAgIGlmICghV2luSHR0cFJlY2VpdmVSZXNwb25zZShyZXF1ZXN0LmgsIG51bGxwdHIpKSB7CiAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgfQoKICAgIERXT1JEIHN0YXR1c0NvZGUgPSAwOwogICAgRFdPUkQgc3RhdHVzU2l6ZSA9IHNpemVvZihzdGF0dXNDb2RlKTsKICAgIGlmICghV2luSHR0cFF1ZXJ5SGVhZGVycyhyZXF1ZXN0LmgsIFdJTkhUVFBfUVVFUllfU1RBVFVTX0NPREUgfCBXSU5IVFRQX1FVRVJZX0ZMQUdfTlVNQkVSLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgIG51bGxwdHIsICZzdGF0dXNDb2RlLCAmc3RhdHVzU2l6ZSwgbnVsbHB0cikgfHwKICAgICAgICBzdGF0dXNDb2RlICE9IDIwMCkgewogICAgICAgIHJldHVybiBmYWxzZTsKICAgIH0KCiAgICB3aGlsZSAodHJ1ZSkgewogICAgICAgIERXT1JEIGF2YWlsID0gMDsKICAgICAgICBpZiAoIVdpbkh0dHBRdWVyeURhdGFBdmFpbGFibGUocmVxdWVzdC5oLCAmYXZhaWwpKSByZXR1cm4gZmFsc2U7CiAgICAgICAgaWYgKGF2YWlsID09IDApIGJyZWFrOwoKICAgICAgICBzdGQ6OnZlY3RvcjxjaGFyPiBidWYoYXZhaWwpOwogICAgICAgIERXT1JEIHJlYWQgPSAwOwogICAgICAgIGlmICghV2luSHR0cFJlYWREYXRhKHJlcXVlc3QuaCwgYnVmLmRhdGEoKSwgYXZhaWwsICZyZWFkKSkgcmV0dXJuIGZhbHNlOwogICAgICAgIGlmIChyZWFkID09IDApIGJyZWFrOwogICAgICAgIG91dC5hcHBlbmQoYnVmLmRhdGEoKSwgcmVhZCk7CiAgICB9CiAgICByZXR1cm4gdHJ1ZTsKfQoKYm9vbCBkb3dubG9hZEZpbGUoY29uc3Qgc3RkOjp3c3RyaW5nJiBob3N0LCBjb25zdCBzdGQ6OndzdHJpbmcmIHBhdGgsIGNvbnN0IGZzOjpwYXRoJiBkZXN0KSB7CiAgICBXaW5IdHRwSGFuZGxlIHNlc3Npb24oV2luSHR0cE9wZW4oCiAgICAgICAga1VzZXJBZ2VudCwKICAgICAgICBXSU5IVFRQX0FDQ0VTU19UWVBFX0RFRkFVTFRfUFJPWFksCiAgICAgICAgV0lOSFRUUF9OT19QUk9YWV9OQU1FLAogICAgICAgIFdJTkhUVFBfTk9fUFJPWFlfQllQQVNTLAogICAgICAgIDApKTsKICAgIGlmICghc2Vzc2lvbikgcmV0dXJuIGZhbHNlOwoKICAgIFdpbkh0dHBTZXRUaW1lb3V0cyhzZXNzaW9uLmgsIDUwMDAsIDUwMDAsIDEwMDAwLCAzMDAwMCk7CgogICAgV2luSHR0cEhhbmRsZSBjb25uZWN0KFdpbkh0dHBDb25uZWN0KHNlc3Npb24uaCwgaG9zdC5jX3N0cigpLCBJTlRFUk5FVF9ERUZBVUxUX0hUVFBTX1BPUlQsIDApKTsKICAgIGlmICghY29ubmVjdCkgcmV0dXJuIGZhbHNlOwoKICAgIFdpbkh0dHBIYW5kbGUgcmVxdWVzdChXaW5IdHRwT3BlblJlcXVlc3QoCiAgICAgICAgY29ubmVjdC5oLCBMIkdFVCIsIHBhdGguY19zdHIoKSwKICAgICAgICBudWxscHRyLCBXSU5IVFRQX05PX1JFRkVSRVIsIFdJTkhUVFBfREVGQVVMVF9BQ0NFUFRfVFlQRVMsIFdJTkhUVFBfRkxBR19TRUNVUkUpKTsKICAgIGlmICghcmVxdWVzdCkgcmV0dXJuIGZhbHNlOwoKICAgIERXT1JEIHJlZGlyZWN0UG9saWN5ID0gV0lOSFRUUF9PUFRJT05fUkVESVJFQ1RfUE9MSUNZX0RJU0FMTE9XX0hUVFBTX1RPX0hUVFA7CiAgICBXaW5IdHRwU2V0T3B0aW9uKHJlcXVlc3QuaCwgV0lOSFRUUF9PUFRJT05fUkVESVJFQ1RfUE9MSUNZLCAmcmVkaXJlY3RQb2xpY3ksIHNpemVvZihyZWRpcmVjdFBvbGljeSkpOwoKICAgIGlmICghV2luSHR0cFNlbmRSZXF1ZXN0KHJlcXVlc3QuaCwgV0lOSFRUUF9OT19BRERJVElPTkFMX0hFQURFUlMsIDAsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBXSU5IVFRQX05PX1JFUVVFU1RfREFUQSwgMCwgMCwgMCkpIHsKICAgICAgICByZXR1cm4gZmFsc2U7CiAgICB9CiAgICBpZiAoIVdpbkh0dHBSZWNlaXZlUmVzcG9uc2UocmVxdWVzdC5oLCBudWxscHRyKSkgewogICAgICAgIHJldHVybiBmYWxzZTsKICAgIH0KCiAgICBEV09SRCBzdGF0dXNDb2RlID0gMDsKICAgIERXT1JEIHN0YXR1c1NpemUgPSBzaXplb2Yoc3RhdHVzQ29kZSk7CiAgICBpZiAoIVdpbkh0dHBRdWVyeUhlYWRlcnMocmVxdWVzdC5oLCBXSU5IVFRQX1FVRVJZX1NUQVRVU19DT0RFIHwgV0lOSFRUUF9RVUVSWV9GTEFHX05VTUJFUiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICBudWxscHRyLCAmc3RhdHVzQ29kZSwgJnN0YXR1c1NpemUsIG51bGxwdHIpIHx8CiAgICAgICAgc3RhdHVzQ29kZSAhPSAyMDApIHsKICAgICAgICByZXR1cm4gZmFsc2U7CiAgICB9CgogICAgc3RkOjpvZnN0cmVhbSBmaWxlKGRlc3QsIHN0ZDo6aW9zOjpiaW5hcnkgfCBzdGQ6Omlvczo6dHJ1bmMpOwogICAgaWYgKCFmaWxlLmlzX29wZW4oKSkgcmV0dXJuIGZhbHNlOwoKICAgIHdoaWxlICh0cnVlKSB7CiAgICAgICAgRFdPUkQgYXZhaWwgPSAwOwogICAgICAgIGlmICghV2luSHR0cFF1ZXJ5RGF0YUF2YWlsYWJsZShyZXF1ZXN0LmgsICZhdmFpbCkpIHJldHVybiBmYWxzZTsKICAgICAgICBpZiAoYXZhaWwgPT0gMCkgYnJlYWs7CgogICAgICAgIHN0ZDo6dmVjdG9yPGNoYXI+IGJ1ZihhdmFpbCk7CiAgICAgICAgRFdPUkQgcmVhZCA9IDA7CiAgICAgICAgaWYgKCFXaW5IdHRwUmVhZERhdGEocmVxdWVzdC5oLCBidWYuZGF0YSgpLCBhdmFpbCwgJnJlYWQpKSByZXR1cm4gZmFsc2U7CiAgICAgICAgaWYgKHJlYWQgPT0gMCkgYnJlYWs7CgogICAgICAgIGZpbGUud3JpdGUoYnVmLmRhdGEoKSwgc3RhdGljX2Nhc3Q8c3RkOjpzdHJlYW1zaXplPihyZWFkKSk7CiAgICAgICAgaWYgKCFmaWxlLmdvb2QoKSkgcmV0dXJuIGZhbHNlOwogICAgfQoKICAgIGZpbGUuZmx1c2goKTsKICAgIHJldHVybiBmaWxlLmdvb2QoKTsKfQoKc3RkOjpzdHJpbmcgbGF0ZXN0VmVyc2lvbigpIHsKICAgIHN0ZDo6c3RyaW5nIGpzb247CiAgICBpZiAoIWh0dHBHZXRUb1N0cmluZyhMImFwaS5naXRodWIuY29tIiwgTCIvcmVwb3MveXQtZGxwL3l0LWRscC9yZWxlYXNlcy9sYXRlc3QiLCBqc29uKSkgewogICAgICAgIHJldHVybiB7fTsKICAgIH0KICAgIHNpemVfdCBrZXlQb3MgPSBqc29uLmZpbmQoIlwidGFnX25hbWVcIiIpOwogICAgaWYgKGtleVBvcyA9PSBzdGQ6OnN0cmluZzo6bnBvcykgcmV0dXJuIHt9OwogICAgc2l6ZV90IGNvbG9uUG9zID0ganNvbi5maW5kKCc6Jywga2V5UG9zICsgMTApOwogICAgaWYgKGNvbG9uUG9zID09IHN0ZDo6c3RyaW5nOjpucG9zKSByZXR1cm4ge307CiAgICBzaXplX3Qgc3RhcnRRdW90ZSA9IGpzb24uZmluZCgnIicsIGNvbG9uUG9zICsgMSk7CiAgICBpZiAoc3RhcnRRdW90ZSA9PSBzdGQ6OnN0cmluZzo6bnBvcykgcmV0dXJuIHt9OwogICAgc2l6ZV90IGVuZFF1b3RlID0ganNvbi5maW5kKCciJywgc3RhcnRRdW90ZSArIDEpOwogICAgaWYgKGVuZFF1b3RlID09IHN0ZDo6c3RyaW5nOjpucG9zIHx8IGVuZFF1b3RlIDw9IHN0YXJ0UXVvdGUgKyAxKSByZXR1cm4ge307CgogICAgc3RkOjpzdHJpbmcgdGFnID0ganNvbi5zdWJzdHIoc3RhcnRRdW90ZSArIDEsIGVuZFF1b3RlIC0gc3RhcnRRdW90ZSAtIDEpOwogICAgZm9yIChjaGFyIGMgOiB0YWcpIHsKICAgICAgICBpZiAoISgoYyA+PSAnMCcgJiYgYyA8PSAnOScpIHx8IChjID49ICdhJyAmJiBjIDw9ICd6JykgfHwKICAgICAgICAgICAgICAoYyA+PSAnQScgJiYgYyA8PSAnWicpIHx8IGMgPT0gJy4nIHx8IGMgPT0gJy0nIHx8IGMgPT0gJ18nKSkgewogICAgICAgICAgICByZXR1cm4ge307CiAgICAgICAgfQogICAgfQogICAgcmV0dXJuIHRhZzsKfQoKc3RkOjpzdHJpbmcgZmV0Y2hFeHBlY3RlZFNoYTI1Nihjb25zdCBzdGQ6OndzdHJpbmcmIHRhZykgewogICAgc3RkOjp3c3RyaW5nIHBhdGggPSB0YWcuZW1wdHkoKQogICAgICAgID8gTCIveXQtZGxwL3l0LWRscC9yZWxlYXNlcy9sYXRlc3QvZG93bmxvYWQvU0hBMi0yNTZTVU1TIgogICAgICAgIDogKEwiL3l0LWRscC95dC1kbHAvcmVsZWFzZXMvZG93bmxvYWQvIiArIHRhZyArIEwiL1NIQTItMjU2U1VNUyIpOwoKICAgIHN0ZDo6c3RyaW5nIGJvZHk7CiAgICBpZiAoIWh0dHBHZXRUb1N0cmluZyhMImdpdGh1Yi5jb20iLCBwYXRoLCBib2R5KSkgewogICAgICAgIHJldHVybiB7fTsKICAgIH0KCiAgICBzaXplX3QgcG9zID0gMDsKICAgIHdoaWxlIChwb3MgPCBib2R5LnNpemUoKSkgewogICAgICAgIHNpemVfdCBlb2wgPSBib2R5LmZpbmQoJ1xuJywgcG9zKTsKICAgICAgICBpZiAoZW9sID09IHN0ZDo6c3RyaW5nOjpucG9zKSBlb2wgPSBib2R5LnNpemUoKTsKICAgICAgICBzdGQ6OnN0cmluZyBsaW5lID0gYm9keS5zdWJzdHIocG9zLCBlb2wgLSBwb3MpOwogICAgICAgIGlmICghbGluZS5lbXB0eSgpICYmIGxpbmUuYmFjaygpID09ICdccicpIGxpbmUucG9wX2JhY2soKTsKICAgICAgICBwb3MgPSBlb2wgKyAxOwoKICAgICAgICBzaXplX3Qgc3BhY2UgPSBsaW5lLmZpbmQoJyAnKTsKICAgICAgICBpZiAoc3BhY2UgPT0gNjQpIHsKICAgICAgICAgICAgc3RkOjpzdHJpbmcgbmFtZSA9IGxpbmUuc3Vic3RyKHNwYWNlKTsKICAgICAgICAgICAgc2l6ZV90IGZpcnN0Tm9uU3BhY2UgPSBuYW1lLmZpbmRfZmlyc3Rfbm90X29mKCIgKiIpOwogICAgICAgICAgICBpZiAoZmlyc3ROb25TcGFjZSAhPSBzdGQ6OnN0cmluZzo6bnBvcyAmJiBuYW1lLnN1YnN0cihmaXJzdE5vblNwYWNlKSA9PSAieXQtZGxwLmV4ZSIpIHsKICAgICAgICAgICAgICAgIHJldHVybiB0b0xvd2VyQXNjaWkobGluZS5zdWJzdHIoMCwgNjQpKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KICAgIHJldHVybiB7fTsKfQoKc3RkOjpzdHJpbmcgY29tcHV0ZUZpbGVTaGEyNTYoY29uc3QgZnM6OnBhdGgmIHBhdGgpIHsKICAgIEJDUllQVF9BTEdfSEFORExFIGhBbGcgPSBudWxscHRyOwogICAgQkNSWVBUX0hBU0hfSEFORExFIGhIYXNoID0gbnVsbHB0cjsKICAgIHN0ZDo6c3RyaW5nIHJlc3VsdDsKCiAgICBpZiAoIW50T2soQkNyeXB0T3BlbkFsZ29yaXRobVByb3ZpZGVyKCZoQWxnLCBCQ1JZUFRfU0hBMjU2X0FMR09SSVRITSwgbnVsbHB0ciwgMCkpKSB7CiAgICAgICAgcmV0dXJuIHt9OwogICAgfQoKICAgIERXT1JEIG9iakxlbiA9IDAsIGhhc2hMZW4gPSAwLCBjYkRhdGEgPSAwOwogICAgYm9vbCBvayA9IG50T2soQkNyeXB0R2V0UHJvcGVydHkoaEFsZywgQkNSWVBUX09CSkVDVF9MRU5HVEgsIHJlaW50ZXJwcmV0X2Nhc3Q8UFVDSEFSPigmb2JqTGVuKSwgc2l6ZW9mKG9iakxlbiksICZjYkRhdGEsIDApKSAmJgogICAgICAgICAgICAgIG50T2soQkNyeXB0R2V0UHJvcGVydHkoaEFsZywgQkNSWVBUX0hBU0hfTEVOR1RILCByZWludGVycHJldF9jYXN0PFBVQ0hBUj4oJmhhc2hMZW4pLCBzaXplb2YoaGFzaExlbiksICZjYkRhdGEsIDApKTsKCiAgICBzdGQ6OnZlY3RvcjxCWVRFPiBoYXNoT2JqKG9iakxlbik7CiAgICBzdGQ6OnZlY3RvcjxCWVRFPiBoYXNoKGhhc2hMZW4pOwoKICAgIGlmIChvayAmJiBudE9rKEJDcnlwdENyZWF0ZUhhc2goaEFsZywgJmhIYXNoLCBoYXNoT2JqLmRhdGEoKSwgb2JqTGVuLCBudWxscHRyLCAwLCAwKSkpIHsKICAgICAgICBzdGQ6Omlmc3RyZWFtIGZpbGUocGF0aCwgc3RkOjppb3M6OmJpbmFyeSk7CiAgICAgICAgaWYgKGZpbGUuaXNfb3BlbigpKSB7CiAgICAgICAgICAgIHN0ZDo6dmVjdG9yPGNoYXI+IGJ1Zig2NTUzNik7CiAgICAgICAgICAgIHdoaWxlIChmaWxlKSB7CiAgICAgICAgICAgICAgICBmaWxlLnJlYWQoYnVmLmRhdGEoKSwgc3RhdGljX2Nhc3Q8c3RkOjpzdHJlYW1zaXplPihidWYuc2l6ZSgpKSk7CiAgICAgICAgICAgICAgICBzdGQ6OnN0cmVhbXNpemUgbiA9IGZpbGUuZ2NvdW50KCk7CiAgICAgICAgICAgICAgICBpZiAobiA+IDApIHsKICAgICAgICAgICAgICAgICAgICBpZiAoIW50T2soQkNyeXB0SGFzaERhdGEoaEhhc2gsIHJlaW50ZXJwcmV0X2Nhc3Q8UFVDSEFSPihidWYuZGF0YSgpKSwgc3RhdGljX2Nhc3Q8VUxPTkc+KG4pLCAwKSkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgb2sgPSBmYWxzZTsKICAgICAgICAgICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChvayAmJiBmaWxlLmVvZigpICYmIG50T2soQkNyeXB0RmluaXNoSGFzaChoSGFzaCwgaGFzaC5kYXRhKCksIGhhc2hMZW4sIDApKSkgewogICAgICAgICAgICAgICAgcmVzdWx0LnJlc2VydmUoaGFzaExlbiAqIDIpOwogICAgICAgICAgICAgICAgc3RhdGljIGNvbnN0ZXhwciBjaGFyIGtIZXhbXSA9ICIwMTIzNDU2Nzg5YWJjZGVmIjsKICAgICAgICAgICAgICAgIGZvciAoQllURSBiIDogaGFzaCkgewogICAgICAgICAgICAgICAgICAgIHJlc3VsdC5wdXNoX2JhY2soa0hleFsoYiA+PiA0KSAmIDB4Rl0pOwogICAgICAgICAgICAgICAgICAgIHJlc3VsdC5wdXNoX2JhY2soa0hleFtiICYgMHhGXSk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgQkNyeXB0RGVzdHJveUhhc2goaEhhc2gpOwogICAgfQoKICAgIEJDcnlwdENsb3NlQWxnb3JpdGhtUHJvdmlkZXIoaEFsZywgMCk7CiAgICByZXR1cm4gcmVzdWx0Owp9Cgpib29sIGlzVmFsaWRQRShjb25zdCBmczo6cGF0aCYgcGF0aCkgewogICAgV2luSGFuZGxlIGYoQ3JlYXRlRmlsZVcocGF0aC5jX3N0cigpLCBHRU5FUklDX1JFQUQsIEZJTEVfU0hBUkVfUkVBRCwgbnVsbHB0ciwgT1BFTl9FWElTVElORywgMCwgbnVsbHB0cikpOwogICAgaWYgKCFmKSByZXR1cm4gZmFsc2U7CiAgICBCWVRFIGhlYWRlclsyXSA9IHt9OwogICAgRFdPUkQgcmVhZCA9IDA7CiAgICByZXR1cm4gUmVhZEZpbGUoZi5oLCBoZWFkZXIsIDIsICZyZWFkLCBudWxscHRyKSAmJiByZWFkID09IDIgJiYgaGVhZGVyWzBdID09ICdNJyAmJiBoZWFkZXJbMV0gPT0gJ1onOwp9Cgpib29sIHJlcGxhY2VGaWxlUmV0cnkoY29uc3QgZnM6OnBhdGgmIHNyYywgY29uc3QgZnM6OnBhdGgmIGRzdCwgaW50IG1heFJldHJpZXMgPSAxMCkgewogICAgZm9yIChpbnQgaSA9IDA7IGkgPCBtYXhSZXRyaWVzOyArK2kpIHsKICAgICAgICBpZiAoTW92ZUZpbGVFeFcoc3JjLmNfc3RyKCksIGRzdC5jX3N0cigpLCBNT1ZFRklMRV9SRVBMQUNFX0VYSVNUSU5HIHwgTU9WRUZJTEVfV1JJVEVfVEhST1VHSCkpIHsKICAgICAgICAgICAgcmV0dXJuIHRydWU7CiAgICAgICAgfQogICAgICAgIERXT1JEIGVyciA9IEdldExhc3RFcnJvcigpOwogICAgICAgIGlmIChlcnIgIT0gRVJST1JfU0hBUklOR19WSU9MQVRJT04gJiYgZXJyICE9IEVSUk9SX0xPQ0tfVklPTEFUSU9OICYmIGVyciAhPSBFUlJPUl9BQ0NFU1NfREVOSUVEKSB7CiAgICAgICAgICAgIGJyZWFrOwogICAgICAgIH0KICAgICAgICBTbGVlcCg1MDApOwogICAgfQogICAgcmV0dXJuIGZhbHNlOwp9CgpzdGQ6OnN0cmluZyBsb2FkVmVyc2lvbihjb25zdCBmczo6cGF0aCYgdmVyUGF0aCkgewogICAgc3RkOjppZnN0cmVhbSBmKHZlclBhdGgpOwogICAgc3RkOjpzdHJpbmcgdjsKICAgIGlmIChmID4+IHYpIHJldHVybiB2OwogICAgcmV0dXJuIHt9Owp9Cgpib29sIHNhdmVWZXJzaW9uKGNvbnN0IGZzOjpwYXRoJiB2ZXJQYXRoLCBjb25zdCBzdGQ6OnN0cmluZyYgdikgewogICAgc3RkOjpvZnN0cmVhbSBmKHZlclBhdGgsIHN0ZDo6aW9zOjp0cnVuYyk7CiAgICBpZiAoIWYuaXNfb3BlbigpKSByZXR1cm4gZmFsc2U7CiAgICBmIDw8IHY7CiAgICBmLmZsdXNoKCk7CiAgICByZXR1cm4gZi5nb29kKCk7Cn0KCnZvaWQgc2V0VmVyc2lvblRpbWVzdGFtcE9mZnNldChjb25zdCBmczo6cGF0aCYgdmVyUGF0aCwgVUxPTkdMT05HIHN1YnRyYWN0MTAwbnMpIHsKICAgIFdpbkhhbmRsZSBmKENyZWF0ZUZpbGVXKHZlclBhdGguY19zdHIoKSwgRklMRV9XUklURV9BVFRSSUJVVEVTLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgRklMRV9TSEFSRV9SRUFEIHwgRklMRV9TSEFSRV9XUklURSwgbnVsbHB0ciwgT1BFTl9FWElTVElORywgMCwgbnVsbHB0cikpOwogICAgaWYgKCFmKSByZXR1cm47CiAgICBGSUxFVElNRSBub3d7fTsKICAgIEdldFN5c3RlbVRpbWVBc0ZpbGVUaW1lKCZub3cpOwogICAgVUxBUkdFX0lOVEVHRVIgdXt9OwogICAgdS5Mb3dQYXJ0ID0gbm93LmR3TG93RGF0ZVRpbWU7CiAgICB1LkhpZ2hQYXJ0ID0gbm93LmR3SGlnaERhdGVUaW1lOwogICAgaWYgKHUuUXVhZFBhcnQgPiBzdWJ0cmFjdDEwMG5zKSB1LlF1YWRQYXJ0IC09IHN1YnRyYWN0MTAwbnM7CiAgICBGSUxFVElNRSB0YXJnZXR7fTsKICAgIHRhcmdldC5kd0xvd0RhdGVUaW1lID0gdS5Mb3dQYXJ0OwogICAgdGFyZ2V0LmR3SGlnaERhdGVUaW1lID0gdS5IaWdoUGFydDsKICAgIFNldEZpbGVUaW1lKGYuaCwgbnVsbHB0ciwgbnVsbHB0ciwgJnRhcmdldCk7Cn0KCmJvb2wgc2hvdWxkQ2hlY2tVcGRhdGUoY29uc3QgZnM6OnBhdGgmIHZlclBhdGgpIHsKICAgIFdJTjMyX0ZJTEVfQVRUUklCVVRFX0RBVEEgdmVyRGF0YXt9OwogICAgaWYgKCFHZXRGaWxlQXR0cmlidXRlc0V4Vyh2ZXJQYXRoLmNfc3RyKCksIEdldEZpbGVFeEluZm9TdGFuZGFyZCwgJnZlckRhdGEpKSB7CiAgICAgICAgcmV0dXJuIHRydWU7CiAgICB9CiAgICBGSUxFVElNRSBub3d7fTsKICAgIEdldFN5c3RlbVRpbWVBc0ZpbGVUaW1lKCZub3cpOwogICAgVUxBUkdFX0lOVEVHRVIgdU5vd3t9LCB1RmlsZXt9OwogICAgdU5vdy5Mb3dQYXJ0ID0gbm93LmR3TG93RGF0ZVRpbWU7CiAgICB1Tm93LkhpZ2hQYXJ0ID0gbm93LmR3SGlnaERhdGVUaW1lOwogICAgdUZpbGUuTG93UGFydCA9IHZlckRhdGEuZnRMYXN0V3JpdGVUaW1lLmR3TG93RGF0ZVRpbWU7CiAgICB1RmlsZS5IaWdoUGFydCA9IHZlckRhdGEuZnRMYXN0V3JpdGVUaW1lLmR3SGlnaERhdGVUaW1lOwogICAgaWYgKHVOb3cuUXVhZFBhcnQgPD0gdUZpbGUuUXVhZFBhcnQpIHsKICAgICAgICByZXR1cm4gZmFsc2U7CiAgICB9CiAgICByZXR1cm4gKHVOb3cuUXVhZFBhcnQgLSB1RmlsZS5RdWFkUGFydCkgPiBrT25lRGF5MTAwbnM7Cn0KCmJvb2wgdXBkYXRlWXRkbHAoY29uc3QgZnM6OnBhdGgmIGRpciwgY29uc3QgZnM6OnBhdGgmIHJlYWwsIGNvbnN0IHN0ZDo6c3RyaW5nJiB0YWcgPSB7fSkgewogICAgc3RkOjp3c3RyaW5nIHdUYWcgPSB1dGY4VG9XaWRlKHRhZyk7CiAgICBzdGQ6OndzdHJpbmcgZGxQYXRoID0gd1RhZy5lbXB0eSgpCiAgICAgICAgPyBMIi95dC1kbHAveXQtZGxwL3JlbGVhc2VzL2xhdGVzdC9kb3dubG9hZC95dC1kbHAuZXhlIgogICAgICAgIDogKEwiL3l0LWRscC95dC1kbHAvcmVsZWFzZXMvZG93bmxvYWQvIiArIHdUYWcgKyBMIi95dC1kbHAuZXhlIik7CgogICAgZnM6OnBhdGggdG1wID0gZGlyIC8gKEwieXQtZGxwX3JlYWxfIiArIHN0ZDo6dG9fd3N0cmluZyhHZXRDdXJyZW50UHJvY2Vzc0lkKCkpICsgTCIudG1wIik7CiAgICBzdGQ6OmVycm9yX2NvZGUgZWM7CgogICAgaWYgKCFkb3dubG9hZEZpbGUoTCJnaXRodWIuY29tIiwgZGxQYXRoLCB0bXApKSB7CiAgICAgICAgZnM6OnJlbW92ZSh0bXAsIGVjKTsKICAgICAgICByZXR1cm4gZmFsc2U7CiAgICB9CiAgICBpZiAoIWZpbGVFeGlzdHModG1wKSB8fCAhaXNWYWxpZFBFKHRtcCkpIHsKICAgICAgICBmczo6cmVtb3ZlKHRtcCwgZWMpOwogICAgICAgIHJldHVybiBmYWxzZTsKICAgIH0KCiAgICBzdGQ6OnN0cmluZyBleHBlY3RlZEhhc2ggPSBmZXRjaEV4cGVjdGVkU2hhMjU2KHdUYWcpOwogICAgaWYgKCFleHBlY3RlZEhhc2guZW1wdHkoKSkgewogICAgICAgIHN0ZDo6c3RyaW5nIGFjdHVhbEhhc2ggPSBjb21wdXRlRmlsZVNoYTI1Nih0bXApOwogICAgICAgIGlmIChhY3R1YWxIYXNoLmVtcHR5KCkgfHwgYWN0dWFsSGFzaCAhPSBleHBlY3RlZEhhc2gpIHsKICAgICAgICAgICAgZnM6OnJlbW92ZSh0bXAsIGVjKTsKICAgICAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgICAgIH0KICAgIH0KCiAgICBpZiAoIXJlcGxhY2VGaWxlUmV0cnkodG1wLCByZWFsKSkgewogICAgICAgIGZzOjpyZW1vdmUodG1wLCBlYyk7CiAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgfQogICAgcmV0dXJuIHRydWU7Cn0KCnZvaWQgY2xlYW51cE9sZFRlbXBEaXJzKGNvbnN0IGZzOjpwYXRoJiB0ZW1wRGlyKSB7CiAgICBzdGQ6OmVycm9yX2NvZGUgZWM7CiAgICBpZiAoIWZzOjppc19kaXJlY3RvcnkodGVtcERpciwgZWMpKSByZXR1cm47CiAgICBhdXRvIG5vdyA9IGZzOjpmaWxlX3RpbWVfdHlwZTo6Y2xvY2s6Om5vdygpOwogICAgZm9yIChjb25zdCBhdXRvJiBlbnRyeSA6IGZzOjpkaXJlY3RvcnlfaXRlcmF0b3IodGVtcERpciwgZWMpKSB7CiAgICAgICAgaWYgKGVjKSBicmVhazsKICAgICAgICBzdGQ6OndzdHJpbmcgZm5hbWUgPSBlbnRyeS5wYXRoKCkuZmlsZW5hbWUoKS53c3RyaW5nKCk7CiAgICAgICAgaWYgKGVudHJ5LmlzX2RpcmVjdG9yeShlYykgJiYgZm5hbWUucmZpbmQoTCJfTUVJIiwgMCkgPT0gMCkgewogICAgICAgICAgICBhdXRvIG10aW1lID0gZW50cnkubGFzdF93cml0ZV90aW1lKGVjKTsKICAgICAgICAgICAgaWYgKCFlYyAmJiAobm93IC0gbXRpbWUpID4gc3RkOjpjaHJvbm86OmhvdXJzKDYpKSB7CiAgICAgICAgICAgICAgICBmczo6cmVtb3ZlX2FsbChlbnRyeS5wYXRoKCksIGVjKTsKICAgICAgICAgICAgICAgIGVjLmNsZWFyKCk7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0KCnZvaWQgcGVyZm9ybUJhY2tncm91bmRVcGRhdGUoY29uc3QgZnM6OnBhdGgmIGRpciwgY29uc3QgZnM6OnBhdGgmIHJlYWwsIGNvbnN0IGZzOjpwYXRoJiB2ZXJQYXRoLCBjb25zdCBmczo6cGF0aCYgdGVtcERpcikgewogICAgV2luSGFuZGxlIG11dGV4KENyZWF0ZU11dGV4VyhudWxscHRyLCBGQUxTRSwga1VwZGF0ZU11dGV4TmFtZSkpOwogICAgaWYgKCFtdXRleCkgcmV0dXJuOwogICAgaWYgKFdhaXRGb3JTaW5nbGVPYmplY3QobXV0ZXguaCwgMCkgIT0gV0FJVF9PQkpFQ1RfMCkgewogICAgICAgIHJldHVybjsKICAgIH0KCiAgICBjbGVhbnVwT2xkVGVtcERpcnModGVtcERpcik7CgogICAgaWYgKHNob3VsZENoZWNrVXBkYXRlKHZlclBhdGgpKSB7CiAgICAgICAgc3RkOjpzdHJpbmcgbGF0ZXN0ID0gbGF0ZXN0VmVyc2lvbigpOwogICAgICAgIGlmIChsYXRlc3QuZW1wdHkoKSkgewogICAgICAgICAgICAvLyBCYWNrIG9mZiBmb3IgMSBob3VyIG9uIEFQSS9uZXR3b3JrIGZhaWx1cmUgaW5zdGVhZCBvZiByZXRyeWluZyBldmVyeSBwbGF5YmFjawogICAgICAgICAgICBpZiAoZmlsZUV4aXN0cyh2ZXJQYXRoKSkgewogICAgICAgICAgICAgICAgc2V0VmVyc2lvblRpbWVzdGFtcE9mZnNldCh2ZXJQYXRoLCBrT25lRGF5MTAwbnMgLSBrT25lSG91cjEwMG5zKTsKICAgICAgICAgICAgfQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHN0ZDo6c3RyaW5nIGxvY2FsID0gbG9hZFZlcnNpb24odmVyUGF0aCk7CiAgICAgICAgICAgIGlmIChsYXRlc3QgPT0gbG9jYWwpIHsKICAgICAgICAgICAgICAgIHNldFZlcnNpb25UaW1lc3RhbXBPZmZzZXQodmVyUGF0aCwgMCk7CiAgICAgICAgICAgIH0gZWxzZSBpZiAodXBkYXRlWXRkbHAoZGlyLCByZWFsLCBsYXRlc3QpKSB7CiAgICAgICAgICAgICAgICBzYXZlVmVyc2lvbih2ZXJQYXRoLCBsYXRlc3QpOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIFJlbGVhc2VNdXRleChtdXRleC5oKTsKfQoKdm9pZCBzcGF3bkJhY2tncm91bmRVcGRhdGUoY29uc3QgZnM6OnBhdGgmIHNlbGYpIHsKICAgIHN0ZDo6d3N0cmluZyBjbWQgPSBxdW90ZUFyZyhzZWxmLndzdHJpbmcoKSkgKyBMIiAiICsga0JnVXBkYXRlRmxhZzsKICAgIFNUQVJUVVBJTkZPVyBzaXt9OwogICAgUFJPQ0VTU19JTkZPUk1BVElPTiBwaXt9OwogICAgc2kuY2IgPSBzaXplb2Yoc2kpOwogICAgaWYgKENyZWF0ZVByb2Nlc3NXKHNlbGYuY19zdHIoKSwgY21kLmRhdGEoKSwgbnVsbHB0ciwgbnVsbHB0ciwgRkFMU0UsCiAgICAgICAgICAgICAgICAgICAgICAgQ1JFQVRFX05PX1dJTkRPVyB8IERFVEFDSEVEX1BST0NFU1MsIG51bGxwdHIsIG51bGxwdHIsICZzaSwgJnBpKSkgewogICAgICAgIENsb3NlSGFuZGxlKHBpLmhQcm9jZXNzKTsKICAgICAgICBDbG9zZUhhbmRsZShwaS5oVGhyZWFkKTsKICAgIH0KfQoKc3RkOjp3c3RyaW5nIGV4dHJhY3RGb3J3YXJkZWRBcmdzKCkgewogICAgY29uc3Qgd2NoYXJfdCogcCA9IEdldENvbW1hbmRMaW5lVygpOwogICAgaWYgKCFwKSByZXR1cm4ge307CiAgICB3aGlsZSAoKnAgPT0gTCcgJyB8fCAqcCA9PSBMJ1x0JykgKytwOwoKICAgIC8vIFNraXAgYXJndlswXSAocXVvdGVkIG9yIHVucXVvdGVkKQogICAgaWYgKCpwID09IEwnIicpIHsKICAgICAgICArK3A7CiAgICAgICAgd2hpbGUgKCpwICYmICpwICE9IEwnIicpICsrcDsKICAgICAgICBpZiAoKnAgPT0gTCciJykgKytwOwogICAgfSBlbHNlIHsKICAgICAgICB3aGlsZSAoKnAgJiYgKnAgIT0gTCcgJyAmJiAqcCAhPSBMJ1x0JykgKytwOwogICAgfQoKICAgIHdoaWxlICgqcCA9PSBMJyAnIHx8ICpwID09IEwnXHQnKSArK3A7CiAgICByZXR1cm4gc3RkOjp3c3RyaW5nKHApOwp9CgppbnQgcnVuUmVhbChjb25zdCBmczo6cGF0aCYgZXhlLCBjb25zdCBmczo6cGF0aCYgY29va2llc1BhdGgpIHsKICAgIHN0ZDo6d3N0cmluZyBhcmdzID0gZXh0cmFjdEZvcndhcmRlZEFyZ3MoKTsKICAgIHN0ZDo6d3N0cmluZyBjbWQgPSBxdW90ZUFyZyhleGUud3N0cmluZygpKTsKCiAgICBpZiAoZmlsZUV4aXN0cyhjb29raWVzUGF0aCkgJiYgYXJncy5maW5kKEwiLS1jb29raWVzIikgPT0gc3RkOjp3c3RyaW5nOjpucG9zKSB7CiAgICAgICAgY21kICs9IEwiIC0tY29va2llcyAiOwogICAgICAgIGNtZCArPSBxdW90ZUFyZyhjb29raWVzUGF0aC53c3RyaW5nKCkpOwogICAgfQogICAgaWYgKCFhcmdzLmVtcHR5KCkpIHsKICAgICAgICBjbWQgKz0gTCIgIjsKICAgICAgICBjbWQgKz0gYXJnczsKICAgIH0KCiAgICBIQU5ETEUgaFN0ZEluID0gR2V0U3RkSGFuZGxlKFNURF9JTlBVVF9IQU5ETEUpOwogICAgSEFORExFIGhTdGRPdXQgPSBHZXRTdGRIYW5kbGUoU1REX09VVFBVVF9IQU5ETEUpOwogICAgSEFORExFIGhTdGRFcnIgPSBHZXRTdGRIYW5kbGUoU1REX0VSUk9SX0hBTkRMRSk7CiAgICBpZiAoaFN0ZEluICYmIGhTdGRJbiAhPSBJTlZBTElEX0hBTkRMRV9WQUxVRSkKICAgICAgICBTZXRIYW5kbGVJbmZvcm1hdGlvbihoU3RkSW4sIEhBTkRMRV9GTEFHX0lOSEVSSVQsIEhBTkRMRV9GTEFHX0lOSEVSSVQpOwogICAgaWYgKGhTdGRPdXQgJiYgaFN0ZE91dCAhPSBJTlZBTElEX0hBTkRMRV9WQUxVRSkKICAgICAgICBTZXRIYW5kbGVJbmZvcm1hdGlvbihoU3RkT3V0LCBIQU5ETEVfRkxBR19JTkhFUklULCBIQU5ETEVfRkxBR19JTkhFUklUKTsKICAgIGlmIChoU3RkRXJyICYmIGhTdGRFcnIgIT0gSU5WQUxJRF9IQU5ETEVfVkFMVUUpCiAgICAgICAgU2V0SGFuZGxlSW5mb3JtYXRpb24oaFN0ZEVyciwgSEFORExFX0ZMQUdfSU5IRVJJVCwgSEFORExFX0ZMQUdfSU5IRVJJVCk7CgogICAgV2luSGFuZGxlIGpvYihDcmVhdGVKb2JPYmplY3RXKG51bGxwdHIsIG51bGxwdHIpKTsKICAgIGlmIChqb2IpIHsKICAgICAgICBKT0JPQkpFQ1RfRVhURU5ERURfTElNSVRfSU5GT1JNQVRJT04gamVsaXt9OwogICAgICAgIGplbGkuQmFzaWNMaW1pdEluZm9ybWF0aW9uLkxpbWl0RmxhZ3MgPSBKT0JfT0JKRUNUX0xJTUlUX0tJTExfT05fSk9CX0NMT1NFOwogICAgICAgIFNldEluZm9ybWF0aW9uSm9iT2JqZWN0KGpvYi5oLCBKb2JPYmplY3RFeHRlbmRlZExpbWl0SW5mb3JtYXRpb24sICZqZWxpLCBzaXplb2YoamVsaSkpOwogICAgfQoKICAgIFNUQVJUVVBJTkZPVyBzaXt9OwogICAgUFJPQ0VTU19JTkZPUk1BVElPTiBwaXt9OwogICAgc2kuY2IgPSBzaXplb2Yoc2kpOwogICAgc2kuZHdGbGFncyA9IFNUQVJURl9VU0VTVERIQU5ETEVTOwogICAgc2kuaFN0ZElucHV0ID0gaFN0ZEluOwogICAgc2kuaFN0ZE91dHB1dCA9IGhTdGRPdXQ7CiAgICBzaS5oU3RkRXJyb3IgPSBoU3RkRXJyOwoKICAgIGlmICghQ3JlYXRlUHJvY2Vzc1coZXhlLmNfc3RyKCksIGNtZC5kYXRhKCksIG51bGxwdHIsIG51bGxwdHIsIFRSVUUsCiAgICAgICAgICAgICAgICAgICAgICAgIENSRUFURV9TVVNQRU5ERUQsIG51bGxwdHIsIG51bGxwdHIsICZzaSwgJnBpKSkgewogICAgICAgIHJldHVybiAxOwogICAgfQoKICAgIFdpbkhhbmRsZSBoUHJvYyhwaS5oUHJvY2Vzcyk7CiAgICBXaW5IYW5kbGUgaFRocmVhZChwaS5oVGhyZWFkKTsKCiAgICBpZiAoam9iKSB7CiAgICAgICAgQXNzaWduUHJvY2Vzc1RvSm9iT2JqZWN0KGpvYi5oLCBoUHJvYy5oKTsKICAgIH0KICAgIFJlc3VtZVRocmVhZChoVGhyZWFkLmgpOwoKICAgIFdhaXRGb3JTaW5nbGVPYmplY3QoaFByb2MuaCwgSU5GSU5JVEUpOwogICAgRFdPUkQgY29kZSA9IDE7CiAgICBHZXRFeGl0Q29kZVByb2Nlc3MoaFByb2MuaCwgJmNvZGUpOwogICAgcmV0dXJuIHN0YXRpY19jYXN0PGludD4oY29kZSk7Cn0KCnZvaWQgcnVuU2V0dXAoY29uc3QgZnM6OnBhdGgmIHNlbGYsIGNvbnN0IGZzOjpwYXRoJiBkaXIpIHsKICAgIGZzOjpwYXRoIHl0ZGxwID0gZGlyIC8gTCJ5dC1kbHAuZXhlIjsKICAgIGZzOjpwYXRoIHJlYWwgPSBkaXIgLyBMInl0LWRscF9yZWFsLmV4ZSI7CiAgICBmczo6cGF0aCB2ZXJQYXRoID0gZGlyIC8gTCJ5dC1kbHBfdmVyc2lvbi50eHQiOwoKICAgIGlmIChmaWxlRXhpc3RzKHl0ZGxwKSkgewogICAgICAgIFNldEZpbGVBdHRyaWJ1dGVzVyh5dGRscC5jX3N0cigpLCBGSUxFX0FUVFJJQlVURV9OT1JNQUwpOwogICAgICAgIGlmICghRGVsZXRlRmlsZVcoeXRkbHAuY19zdHIoKSkpIHsKICAgICAgICAgICAgTWVzc2FnZUJveFcobnVsbHB0ciwKICAgICAgICAgICAgICAgICAgICAgICAgTCJGYWlsZWQgdG8gcmVwbGFjZSB5dC1kbHAuZXhlLlxuUGxlYXNlIGNsb3NlIFZSQ2hhdCBhbmQgdHJ5IGFnYWluLiIsCiAgICAgICAgICAgICAgICAgICAgICAgIEwiVlJDZGxwIiwgTUJfSUNPTkVSUk9SKTsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KICAgIH0KCiAgICBzdGQ6OnN0cmluZyBsYXRlc3QgPSBsYXRlc3RWZXJzaW9uKCk7CiAgICBpZiAoIXVwZGF0ZVl0ZGxwKGRpciwgcmVhbCwgbGF0ZXN0KSkgewogICAgICAgIE1lc3NhZ2VCb3hXKG51bGxwdHIsIEwiRG93bmxvYWQgb3IgdmVyaWZpY2F0aW9uIG9mIHl0LWRscC5leGUgZmFpbGVkLiIsIEwiVlJDZGxwIiwgTUJfSUNPTkVSUk9SKTsKICAgICAgICByZXR1cm47CiAgICB9CgogICAgaWYgKCFDb3B5RmlsZVcoc2VsZi5jX3N0cigpLCB5dGRscC5jX3N0cigpLCBGQUxTRSkpIHsKICAgICAgICBNZXNzYWdlQm94VyhudWxscHRyLCBMIkZhaWxlZCB0byBjb3B5IHdyYXBwZXIgdG8geXQtZGxwLmV4ZS4iLCBMIlZSQ2RscCIsIE1CX0lDT05FUlJPUik7CiAgICAgICAgcmV0dXJuOwogICAgfQogICAgU2V0RmlsZUF0dHJpYnV0ZXNXKHl0ZGxwLmNfc3RyKCksIEZJTEVfQVRUUklCVVRFX1JFQURPTkxZKTsKCiAgICBpZiAoIWxhdGVzdC5lbXB0eSgpKSB7CiAgICAgICAgc2F2ZVZlcnNpb24odmVyUGF0aCwgbGF0ZXN0KTsKICAgIH0KCiAgICBNZXNzYWdlQm94VyhudWxscHRyLCBMIlNldHVwIGNvbXBsZXRlISIsIEwiVlJDZGxwIiwgTUJfSUNPTklORk9STUFUSU9OKTsKfQoKfSAvLyBuYW1lc3BhY2UKCmludCB3bWFpbihpbnQgYXJnYywgd2NoYXJfdCoqIGFyZ3YpIHsKICAgIGZzOjpwYXRoIHNlbGYgPSBnZXRFeGVQYXRoKCk7CiAgICBpZiAoc2VsZi5lbXB0eSgpKSByZXR1cm4gMTsKCiAgICBmczo6cGF0aCBkaXIgPSBzZWxmLnBhcmVudF9wYXRoKCk7CiAgICBzdGQ6OndzdHJpbmcgbmFtZSA9IHNlbGYuZmlsZW5hbWUoKS53c3RyaW5nKCk7CiAgICBmczo6cGF0aCByZWFsID0gZGlyIC8gTCJ5dC1kbHBfcmVhbC5leGUiOwogICAgZnM6OnBhdGggdmVyUGF0aCA9IGRpciAvIEwieXQtZGxwX3ZlcnNpb24udHh0IjsKICAgIGZzOjpwYXRoIGNvb2tpZXNQYXRoID0gZGlyIC8gTCJjb29raWVzLnR4dCI7CiAgICBmczo6cGF0aCB0ZW1wRGlyID0gZGlyIC8gTCJ0bXAiOwoKICAgIHN0ZDo6ZXJyb3JfY29kZSBlYzsKICAgIGZzOjpjcmVhdGVfZGlyZWN0b3JpZXModGVtcERpciwgZWMpOwogICAgU2V0RW52aXJvbm1lbnRWYXJpYWJsZVcoTCJURU1QIiwgdGVtcERpci5jX3N0cigpKTsKICAgIFNldEVudmlyb25tZW50VmFyaWFibGVXKEwiVE1QIiwgdGVtcERpci5jX3N0cigpKTsKCiAgICBpZiAoX3djc2ljbXAobmFtZS5jX3N0cigpLCBMIlZSQ2RscHNldHVwLmV4ZSIpID09IDApIHsKICAgICAgICBydW5TZXR1cChzZWxmLCBkaXIpOwogICAgICAgIHJldHVybiAwOwogICAgfQoKICAgIGlmIChhcmdjID09IDIgJiYgd2NzY21wKGFyZ3ZbMV0sIGtCZ1VwZGF0ZUZsYWcpID09IDApIHsKICAgICAgICBwZXJmb3JtQmFja2dyb3VuZFVwZGF0ZShkaXIsIHJlYWwsIHZlclBhdGgsIHRlbXBEaXIpOwogICAgICAgIHJldHVybiAwOwogICAgfQoKICAgIGlmICghZmlsZUV4aXN0cyhyZWFsKSkgewogICAgICAgIFdpbkhhbmRsZSBtdXRleChDcmVhdGVNdXRleFcobnVsbHB0ciwgRkFMU0UsIGtVcGRhdGVNdXRleE5hbWUpKTsKICAgICAgICBpZiAobXV0ZXgpIFdhaXRGb3JTaW5nbGVPYmplY3QobXV0ZXguaCwgMzAwMDApOwogICAgICAgIGlmICghZmlsZUV4aXN0cyhyZWFsKSkgewogICAgICAgICAgICBzdGQ6OnN0cmluZyBsYXRlc3QgPSBsYXRlc3RWZXJzaW9uKCk7CiAgICAgICAgICAgIGlmICh1cGRhdGVZdGRscChkaXIsIHJlYWwsIGxhdGVzdCkgJiYgIWxhdGVzdC5lbXB0eSgpKSB7CiAgICAgICAgICAgICAgICBzYXZlVmVyc2lvbih2ZXJQYXRoLCBsYXRlc3QpOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGlmIChtdXRleCkgUmVsZWFzZU11dGV4KG11dGV4LmgpOwogICAgICAgIGlmICghZmlsZUV4aXN0cyhyZWFsKSkgcmV0dXJuIDE7CiAgICB9IGVsc2UgaWYgKHNob3VsZENoZWNrVXBkYXRlKHZlclBhdGgpKSB7CiAgICAgICAgc3Bhd25CYWNrZ3JvdW5kVXBkYXRlKHNlbGYpOwogICAgfQoKICAgIHJldHVybiBydW5SZWFsKHJlYWwsIGNvb2tpZXNQYXRoKTsKfQ==
+#define NOMINMAX
+#include <windows.h>
+#include <winhttp.h>
+#include <bcrypt.h>
+
+#include <algorithm>
+#include <chrono>
+#include <cstdio>
+#include <cwchar>
+#include <cwctype>
+#include <filesystem>
+#include <fstream>
+#include <string>
+#include <vector>
+
+#pragma comment(lib, "winhttp.lib")
+#pragma comment(lib, "bcrypt.lib")
+#pragma comment(lib, "user32.lib")
+
+namespace fs = std::filesystem;
+
+namespace {
+
+constexpr wchar_t kUserAgent[] = L"VRCdlpsetup/1.1";
+constexpr wchar_t kUpdateMutexName[] = L"Local\\VRCdlpUpdateMutex";
+constexpr wchar_t kBgUpdateFlag[] = L"--vrcdlp-bg-update";
+constexpr ULONGLONG kOneHour100ns = 36000000000ULL;
+constexpr ULONGLONG kOneDay100ns = 864000000000ULL;
+
+struct WinHttpHandle {
+    HINTERNET h = nullptr;
+    WinHttpHandle() = default;
+    explicit WinHttpHandle(HINTERNET handle) : h(handle) {}
+    ~WinHttpHandle() {
+        if (h) WinHttpCloseHandle(h);
+    }
+    WinHttpHandle(const WinHttpHandle&) = delete;
+    WinHttpHandle& operator=(const WinHttpHandle&) = delete;
+    explicit operator bool() const { return h != nullptr; }
+};
+
+struct WinHandle {
+    HANDLE h = nullptr;
+    WinHandle() = default;
+    explicit WinHandle(HANDLE handle) : h(handle) {}
+    ~WinHandle() {
+        if (h && h != INVALID_HANDLE_VALUE) CloseHandle(h);
+    }
+    WinHandle(const WinHandle&) = delete;
+    WinHandle& operator=(const WinHandle&) = delete;
+    explicit operator bool() const { return h != nullptr && h != INVALID_HANDLE_VALUE; }
+};
+
+bool ntOk(NTSTATUS status) {
+    return status >= 0;
+}
+
+fs::path getExePath() {
+    std::wstring buf(MAX_PATH, L'\0');
+    while (true) {
+        DWORD len = GetModuleFileNameW(nullptr, buf.data(), static_cast<DWORD>(buf.size()));
+        if (len == 0) return {};
+        if (len < buf.size() - 1) {
+            buf.resize(len);
+            return fs::path(buf);
+        }
+        if (buf.size() >= 32768) return {};
+        buf.resize(buf.size() * 2);
+    }
+}
+
+bool fileExists(const fs::path& p) {
+    std::error_code ec;
+    return fs::is_regular_file(p, ec);
+}
+
+std::wstring quoteArg(const std::wstring& s) {
+    if (s.find_first_of(L" \t\"") == std::wstring::npos) {
+        return s;
+    }
+    std::wstring out = L"\"";
+    size_t backslashes = 0;
+    for (wchar_t c : s) {
+        if (c == L'\\') {
+            backslashes++;
+        } else if (c == L'"') {
+            out.append(backslashes * 2 + 1, L'\\');
+            out.push_back(L'"');
+            backslashes = 0;
+        } else {
+            out.append(backslashes, L'\\');
+            out.push_back(c);
+            backslashes = 0;
+        }
+    }
+    out.append(backslashes * 2, L'\\');
+    out.push_back(L'"');
+    return out;
+}
+
+std::wstring utf8ToWide(const std::string& s) {
+    if (s.empty()) return {};
+    int len = MultiByteToWideChar(CP_UTF8, 0, s.data(), static_cast<int>(s.size()), nullptr, 0);
+    if (len <= 0) return {};
+    std::wstring out(static_cast<size_t>(len), L'\0');
+    MultiByteToWideChar(CP_UTF8, 0, s.data(), static_cast<int>(s.size()), out.data(), len);
+    return out;
+}
+
+std::string toLowerAscii(std::string s) {
+    std::transform(s.begin(), s.end(), s.begin(), [](unsigned char c) {
+        return (c >= 'A' && c <= 'Z') ? static_cast<char>(c - 'A' + 'a') : static_cast<char>(c);
+    });
+    return s;
+}
+
+bool httpGetToString(const std::wstring& host, const std::wstring& path, std::string& out) {
+    out.clear();
+    WinHttpHandle session(WinHttpOpen(
+        kUserAgent,
+        WINHTTP_ACCESS_TYPE_DEFAULT_PROXY,
+        WINHTTP_NO_PROXY_NAME,
+        WINHTTP_NO_PROXY_BYPASS,
+        0));
+    if (!session) return false;
+
+    WinHttpSetTimeouts(session.h, 3000, 3000, 5000, 5000);
+
+    WinHttpHandle connect(WinHttpConnect(session.h, host.c_str(), INTERNET_DEFAULT_HTTPS_PORT, 0));
+    if (!connect) return false;
+
+    WinHttpHandle request(WinHttpOpenRequest(
+        connect.h, L"GET", path.c_str(),
+        nullptr, WINHTTP_NO_REFERER, WINHTTP_DEFAULT_ACCEPT_TYPES, WINHTTP_FLAG_SECURE));
+    if (!request) return false;
+
+    DWORD redirectPolicy = WINHTTP_OPTION_REDIRECT_POLICY_DISALLOW_HTTPS_TO_HTTP;
+    WinHttpSetOption(request.h, WINHTTP_OPTION_REDIRECT_POLICY, &redirectPolicy, sizeof(redirectPolicy));
+
+    if (!WinHttpSendRequest(request.h, WINHTTP_NO_ADDITIONAL_HEADERS, 0,
+                            WINHTTP_NO_REQUEST_DATA, 0, 0, 0)) {
+        return false;
+    }
+    if (!WinHttpReceiveResponse(request.h, nullptr)) {
+        return false;
+    }
+
+    DWORD statusCode = 0;
+    DWORD statusSize = sizeof(statusCode);
+    if (!WinHttpQueryHeaders(request.h, WINHTTP_QUERY_STATUS_CODE | WINHTTP_QUERY_FLAG_NUMBER,
+                             nullptr, &statusCode, &statusSize, nullptr) ||
+        statusCode != 200) {
+        return false;
+    }
+
+    while (true) {
+        DWORD avail = 0;
+        if (!WinHttpQueryDataAvailable(request.h, &avail)) return false;
+        if (avail == 0) break;
+
+        std::vector<char> buf(avail);
+        DWORD read = 0;
+        if (!WinHttpReadData(request.h, buf.data(), avail, &read)) return false;
+        if (read == 0) break;
+        out.append(buf.data(), read);
+    }
+    return true;
+}
+
+bool downloadFile(const std::wstring& host, const std::wstring& path, const fs::path& dest) {
+    WinHttpHandle session(WinHttpOpen(
+        kUserAgent,
+        WINHTTP_ACCESS_TYPE_DEFAULT_PROXY,
+        WINHTTP_NO_PROXY_NAME,
+        WINHTTP_NO_PROXY_BYPASS,
+        0));
+    if (!session) return false;
+
+    WinHttpSetTimeouts(session.h, 5000, 5000, 10000, 30000);
+
+    WinHttpHandle connect(WinHttpConnect(session.h, host.c_str(), INTERNET_DEFAULT_HTTPS_PORT, 0));
+    if (!connect) return false;
+
+    WinHttpHandle request(WinHttpOpenRequest(
+        connect.h, L"GET", path.c_str(),
+        nullptr, WINHTTP_NO_REFERER, WINHTTP_DEFAULT_ACCEPT_TYPES, WINHTTP_FLAG_SECURE));
+    if (!request) return false;
+
+    DWORD redirectPolicy = WINHTTP_OPTION_REDIRECT_POLICY_DISALLOW_HTTPS_TO_HTTP;
+    WinHttpSetOption(request.h, WINHTTP_OPTION_REDIRECT_POLICY, &redirectPolicy, sizeof(redirectPolicy));
+
+    if (!WinHttpSendRequest(request.h, WINHTTP_NO_ADDITIONAL_HEADERS, 0,
+                            WINHTTP_NO_REQUEST_DATA, 0, 0, 0)) {
+        return false;
+    }
+    if (!WinHttpReceiveResponse(request.h, nullptr)) {
+        return false;
+    }
+
+    DWORD statusCode = 0;
+    DWORD statusSize = sizeof(statusCode);
+    if (!WinHttpQueryHeaders(request.h, WINHTTP_QUERY_STATUS_CODE | WINHTTP_QUERY_FLAG_NUMBER,
+                             nullptr, &statusCode, &statusSize, nullptr) ||
+        statusCode != 200) {
+        return false;
+    }
+
+    std::ofstream file(dest, std::ios::binary | std::ios::trunc);
+    if (!file.is_open()) return false;
+
+    while (true) {
+        DWORD avail = 0;
+        if (!WinHttpQueryDataAvailable(request.h, &avail)) return false;
+        if (avail == 0) break;
+
+        std::vector<char> buf(avail);
+        DWORD read = 0;
+        if (!WinHttpReadData(request.h, buf.data(), avail, &read)) return false;
+        if (read == 0) break;
+
+        file.write(buf.data(), static_cast<std::streamsize>(read));
+        if (!file.good()) return false;
+    }
+
+    file.flush();
+    return file.good();
+}
+
+std::string latestVersion() {
+    std::string json;
+    if (!httpGetToString(L"api.github.com", L"/repos/yt-dlp/yt-dlp/releases/latest", json)) {
+        return {};
+    }
+    size_t keyPos = json.find("\"tag_name\"");
+    if (keyPos == std::string::npos) return {};
+    size_t colonPos = json.find(':', keyPos + 10);
+    if (colonPos == std::string::npos) return {};
+    size_t startQuote = json.find('"', colonPos + 1);
+    if (startQuote == std::string::npos) return {};
+    size_t endQuote = json.find('"', startQuote + 1);
+    if (endQuote == std::string::npos || endQuote <= startQuote + 1) return {};
+
+    std::string tag = json.substr(startQuote + 1, endQuote - startQuote - 1);
+    for (char c : tag) {
+        if (!((c >= '0' && c <= '9') || (c >= 'a' && c <= 'z') ||
+              (c >= 'A' && c <= 'Z') || c == '.' || c == '-' || c == '_')) {
+            return {};
+        }
+    }
+    return tag;
+}
+
+std::string fetchExpectedSha256(const std::wstring& tag) {
+    std::wstring path = tag.empty()
+        ? L"/yt-dlp/yt-dlp/releases/latest/download/SHA2-256SUMS"
+        : (L"/yt-dlp/yt-dlp/releases/download/" + tag + L"/SHA2-256SUMS");
+
+    std::string body;
+    if (!httpGetToString(L"github.com", path, body)) {
+        return {};
+    }
+
+    size_t pos = 0;
+    while (pos < body.size()) {
+        size_t eol = body.find('\n', pos);
+        if (eol == std::string::npos) eol = body.size();
+        std::string line = body.substr(pos, eol - pos);
+        if (!line.empty() && line.back() == '\r') line.pop_back();
+        pos = eol + 1;
+
+        size_t space = line.find(' ');
+        if (space == 64) {
+            std::string name = line.substr(space);
+            size_t firstNonSpace = name.find_first_not_of(" *");
+            if (firstNonSpace != std::string::npos && name.substr(firstNonSpace) == "yt-dlp.exe") {
+                return toLowerAscii(line.substr(0, 64));
+            }
+        }
+    }
+    return {};
+}
+
+std::string computeFileSha256(const fs::path& path) {
+    BCRYPT_ALG_HANDLE hAlg = nullptr;
+    BCRYPT_HASH_HANDLE hHash = nullptr;
+    std::string result;
+
+    if (!ntOk(BCryptOpenAlgorithmProvider(&hAlg, BCRYPT_SHA256_ALGORITHM, nullptr, 0))) {
+        return {};
+    }
+
+    DWORD objLen = 0, hashLen = 0, cbData = 0;
+    bool ok = ntOk(BCryptGetProperty(hAlg, BCRYPT_OBJECT_LENGTH, reinterpret_cast<PUCHAR>(&objLen), sizeof(objLen), &cbData, 0)) &&
+              ntOk(BCryptGetProperty(hAlg, BCRYPT_HASH_LENGTH, reinterpret_cast<PUCHAR>(&hashLen), sizeof(hashLen), &cbData, 0));
+
+    std::vector<BYTE> hashObj(objLen);
+    std::vector<BYTE> hash(hashLen);
+
+    if (ok && ntOk(BCryptCreateHash(hAlg, &hHash, hashObj.data(), objLen, nullptr, 0, 0))) {
+        std::ifstream file(path, std::ios::binary);
+        if (file.is_open()) {
+            std::vector<char> buf(65536);
+            while (file) {
+                file.read(buf.data(), static_cast<std::streamsize>(buf.size()));
+                std::streamsize n = file.gcount();
+                if (n > 0) {
+                    if (!ntOk(BCryptHashData(hHash, reinterpret_cast<PUCHAR>(buf.data()), static_cast<ULONG>(n), 0))) {
+                        ok = false;
+                        break;
+                    }
+                }
+            }
+            if (ok && file.eof() && ntOk(BCryptFinishHash(hHash, hash.data(), hashLen, 0))) {
+                result.reserve(hashLen * 2);
+                static constexpr char kHex[] = "0123456789abcdef";
+                for (BYTE b : hash) {
+                    result.push_back(kHex[(b >> 4) & 0xF]);
+                    result.push_back(kHex[b & 0xF]);
+                }
+            }
+        }
+        BCryptDestroyHash(hHash);
+    }
+
+    BCryptCloseAlgorithmProvider(hAlg, 0);
+    return result;
+}
+
+bool isValidPE(const fs::path& path) {
+    WinHandle f(CreateFileW(path.c_str(), GENERIC_READ, FILE_SHARE_READ, nullptr, OPEN_EXISTING, 0, nullptr));
+    if (!f) return false;
+    BYTE header[2] = {};
+    DWORD read = 0;
+    return ReadFile(f.h, header, 2, &read, nullptr) && read == 2 && header[0] == 'M' && header[1] == 'Z';
+}
+
+bool replaceFileRetry(const fs::path& src, const fs::path& dst, int maxRetries = 10) {
+    for (int i = 0; i < maxRetries; ++i) {
+        if (MoveFileExW(src.c_str(), dst.c_str(), MOVEFILE_REPLACE_EXISTING | MOVEFILE_WRITE_THROUGH)) {
+            return true;
+        }
+        DWORD err = GetLastError();
+        if (err != ERROR_SHARING_VIOLATION && err != ERROR_LOCK_VIOLATION && err != ERROR_ACCESS_DENIED) {
+            break;
+        }
+        Sleep(500);
+    }
+    return false;
+}
+
+std::string loadVersion(const fs::path& verPath) {
+    std::ifstream f(verPath);
+    std::string v;
+    if (f >> v) return v;
+    return {};
+}
+
+bool saveVersion(const fs::path& verPath, const std::string& v) {
+    std::ofstream f(verPath, std::ios::trunc);
+    if (!f.is_open()) return false;
+    f << v;
+    f.flush();
+    return f.good();
+}
+
+void setVersionTimestampOffset(const fs::path& verPath, ULONGLONG subtract100ns) {
+    WinHandle f(CreateFileW(verPath.c_str(), FILE_WRITE_ATTRIBUTES,
+                            FILE_SHARE_READ | FILE_SHARE_WRITE, nullptr, OPEN_EXISTING, 0, nullptr));
+    if (!f) return;
+    FILETIME now{};
+    GetSystemTimeAsFileTime(&now);
+    ULARGE_INTEGER u{};
+    u.LowPart = now.dwLowDateTime;
+    u.HighPart = now.dwHighDateTime;
+    if (u.QuadPart > subtract100ns) u.QuadPart -= subtract100ns;
+    FILETIME target{};
+    target.dwLowDateTime = u.LowPart;
+    target.dwHighDateTime = u.HighPart;
+    SetFileTime(f.h, nullptr, nullptr, &target);
+}
+
+bool shouldCheckUpdate(const fs::path& verPath) {
+    WIN32_FILE_ATTRIBUTE_DATA verData{};
+    if (!GetFileAttributesExW(verPath.c_str(), GetFileExInfoStandard, &verData)) {
+        return true;
+    }
+    FILETIME now{};
+    GetSystemTimeAsFileTime(&now);
+    ULARGE_INTEGER uNow{}, uFile{};
+    uNow.LowPart = now.dwLowDateTime;
+    uNow.HighPart = now.dwHighDateTime;
+    uFile.LowPart = verData.ftLastWriteTime.dwLowDateTime;
+    uFile.HighPart = verData.ftLastWriteTime.dwHighDateTime;
+    if (uNow.QuadPart <= uFile.QuadPart) {
+        return false;
+    }
+    return (uNow.QuadPart - uFile.QuadPart) > kOneDay100ns;
+}
+
+bool updateYtdlp(const fs::path& dir, const fs::path& real, const std::string& tag = {}) {
+    std::wstring wTag = utf8ToWide(tag);
+    std::wstring dlPath = wTag.empty()
+        ? L"/yt-dlp/yt-dlp/releases/latest/download/yt-dlp.exe"
+        : (L"/yt-dlp/yt-dlp/releases/download/" + wTag + L"/yt-dlp.exe");
+
+    fs::path tmp = dir / (L"yt-dlp_real_" + std::to_wstring(GetCurrentProcessId()) + L".tmp");
+    std::error_code ec;
+
+    if (!downloadFile(L"github.com", dlPath, tmp)) {
+        fs::remove(tmp, ec);
+        return false;
+    }
+    if (!fileExists(tmp) || !isValidPE(tmp)) {
+        fs::remove(tmp, ec);
+        return false;
+    }
+
+    std::string expectedHash = fetchExpectedSha256(wTag);
+    if (!expectedHash.empty()) {
+        std::string actualHash = computeFileSha256(tmp);
+        if (actualHash.empty() || actualHash != expectedHash) {
+            fs::remove(tmp, ec);
+            return false;
+        }
+    }
+
+    if (!replaceFileRetry(tmp, real)) {
+        fs::remove(tmp, ec);
+        return false;
+    }
+    return true;
+}
+
+void cleanupOldTempDirs(const fs::path& tempDir) {
+    std::error_code ec;
+    if (!fs::is_directory(tempDir, ec)) return;
+    auto now = fs::file_time_type::clock::now();
+    for (const auto& entry : fs::directory_iterator(tempDir, ec)) {
+        if (ec) break;
+        std::wstring fname = entry.path().filename().wstring();
+        if (entry.is_directory(ec) && fname.rfind(L"_MEI", 0) == 0) {
+            auto mtime = entry.last_write_time(ec);
+            if (!ec && (now - mtime) > std::chrono::hours(6)) {
+                fs::remove_all(entry.path(), ec);
+                ec.clear();
+            }
+        }
+    }
+}
+
+void performBackgroundUpdate(const fs::path& dir, const fs::path& real, const fs::path& verPath, const fs::path& tempDir) {
+    WinHandle mutex(CreateMutexW(nullptr, FALSE, kUpdateMutexName));
+    if (!mutex) return;
+    if (WaitForSingleObject(mutex.h, 0) != WAIT_OBJECT_0) {
+        return;
+    }
+
+    cleanupOldTempDirs(tempDir);
+
+    if (shouldCheckUpdate(verPath)) {
+        std::string latest = latestVersion();
+        if (latest.empty()) {
+            // Back off for 1 hour on API/network failure instead of retrying every playback
+            if (fileExists(verPath)) {
+                setVersionTimestampOffset(verPath, kOneDay100ns - kOneHour100ns);
+            }
+        } else {
+            std::string local = loadVersion(verPath);
+            if (latest == local) {
+                setVersionTimestampOffset(verPath, 0);
+            } else if (updateYtdlp(dir, real, latest)) {
+                saveVersion(verPath, latest);
+            }
+        }
+    }
+
+    ReleaseMutex(mutex.h);
+}
+
+void spawnBackgroundUpdate(const fs::path& self) {
+    std::wstring cmd = quoteArg(self.wstring()) + L" " + kBgUpdateFlag;
+    STARTUPINFOW si{};
+    PROCESS_INFORMATION pi{};
+    si.cb = sizeof(si);
+    if (CreateProcessW(self.c_str(), cmd.data(), nullptr, nullptr, FALSE,
+                       CREATE_NO_WINDOW | DETACHED_PROCESS, nullptr, nullptr, &si, &pi)) {
+        CloseHandle(pi.hProcess);
+        CloseHandle(pi.hThread);
+    }
+}
+
+std::wstring extractForwardedArgs() {
+    const wchar_t* p = GetCommandLineW();
+    if (!p) return {};
+    while (*p == L' ' || *p == L'\t') ++p;
+
+    // Skip argv[0] (quoted or unquoted)
+    if (*p == L'"') {
+        ++p;
+        while (*p && *p != L'"') ++p;
+        if (*p == L'"') ++p;
+    } else {
+        while (*p && *p != L' ' && *p != L'\t') ++p;
+    }
+
+    while (*p == L' ' || *p == L'\t') ++p;
+    return std::wstring(p);
+}
+
+int runReal(const fs::path& exe, const fs::path& cookiesPath) {
+    std::wstring args = extractForwardedArgs();
+    std::wstring cmd = quoteArg(exe.wstring());
+
+    if (fileExists(cookiesPath) && args.find(L"--cookies") == std::wstring::npos) {
+        cmd += L" --cookies ";
+        cmd += quoteArg(cookiesPath.wstring());
+    }
+    if (!args.empty()) {
+        cmd += L" ";
+        cmd += args;
+    }
+
+    HANDLE hStdIn = GetStdHandle(STD_INPUT_HANDLE);
+    HANDLE hStdOut = GetStdHandle(STD_OUTPUT_HANDLE);
+    HANDLE hStdErr = GetStdHandle(STD_ERROR_HANDLE);
+    if (hStdIn && hStdIn != INVALID_HANDLE_VALUE)
+        SetHandleInformation(hStdIn, HANDLE_FLAG_INHERIT, HANDLE_FLAG_INHERIT);
+    if (hStdOut && hStdOut != INVALID_HANDLE_VALUE)
+        SetHandleInformation(hStdOut, HANDLE_FLAG_INHERIT, HANDLE_FLAG_INHERIT);
+    if (hStdErr && hStdErr != INVALID_HANDLE_VALUE)
+        SetHandleInformation(hStdErr, HANDLE_FLAG_INHERIT, HANDLE_FLAG_INHERIT);
+
+    WinHandle job(CreateJobObjectW(nullptr, nullptr));
+    if (job) {
+        JOBOBJECT_EXTENDED_LIMIT_INFORMATION jeli{};
+        jeli.BasicLimitInformation.LimitFlags = JOB_OBJECT_LIMIT_KILL_ON_JOB_CLOSE;
+        SetInformationJobObject(job.h, JobObjectExtendedLimitInformation, &jeli, sizeof(jeli));
+    }
+
+    STARTUPINFOW si{};
+    PROCESS_INFORMATION pi{};
+    si.cb = sizeof(si);
+    si.dwFlags = STARTF_USESTDHANDLES;
+    si.hStdInput = hStdIn;
+    si.hStdOutput = hStdOut;
+    si.hStdError = hStdErr;
+
+    if (!CreateProcessW(exe.c_str(), cmd.data(), nullptr, nullptr, TRUE,
+                        CREATE_SUSPENDED, nullptr, nullptr, &si, &pi)) {
+        return 1;
+    }
+
+    WinHandle hProc(pi.hProcess);
+    WinHandle hThread(pi.hThread);
+
+    if (job) {
+        AssignProcessToJobObject(job.h, hProc.h);
+    }
+    ResumeThread(hThread.h);
+
+    WaitForSingleObject(hProc.h, INFINITE);
+    DWORD code = 1;
+    GetExitCodeProcess(hProc.h, &code);
+    return static_cast<int>(code);
+}
+
+void runSetup(const fs::path& self, const fs::path& dir) {
+    fs::path ytdlp = dir / L"yt-dlp.exe";
+    fs::path real = dir / L"yt-dlp_real.exe";
+    fs::path verPath = dir / L"yt-dlp_version.txt";
+
+    if (fileExists(ytdlp)) {
+        SetFileAttributesW(ytdlp.c_str(), FILE_ATTRIBUTE_NORMAL);
+        if (!DeleteFileW(ytdlp.c_str())) {
+            MessageBoxW(nullptr,
+                        L"Failed to replace yt-dlp.exe.\nPlease close VRChat and try again.",
+                        L"VRCdlp", MB_ICONERROR);
+            return;
+        }
+    }
+
+    std::string latest = latestVersion();
+    if (!updateYtdlp(dir, real, latest)) {
+        MessageBoxW(nullptr, L"Download or verification of yt-dlp.exe failed.", L"VRCdlp", MB_ICONERROR);
+        return;
+    }
+
+    if (!CopyFileW(self.c_str(), ytdlp.c_str(), FALSE)) {
+        MessageBoxW(nullptr, L"Failed to copy wrapper to yt-dlp.exe.", L"VRCdlp", MB_ICONERROR);
+        return;
+    }
+    SetFileAttributesW(ytdlp.c_str(), FILE_ATTRIBUTE_READONLY);
+
+    if (!latest.empty()) {
+        saveVersion(verPath, latest);
+    }
+
+    MessageBoxW(nullptr, L"Setup complete!", L"VRCdlp", MB_ICONINFORMATION);
+}
+
+} // namespace
+
+int wmain(int argc, wchar_t** argv) {
+    fs::path self = getExePath();
+    if (self.empty()) return 1;
+
+    fs::path dir = self.parent_path();
+    std::wstring name = self.filename().wstring();
+    fs::path real = dir / L"yt-dlp_real.exe";
+    fs::path verPath = dir / L"yt-dlp_version.txt";
+    fs::path cookiesPath = dir / L"cookies.txt";
+    fs::path tempDir = dir / L"tmp";
+
+    std::error_code ec;
+    fs::create_directories(tempDir, ec);
+    SetEnvironmentVariableW(L"TEMP", tempDir.c_str());
+    SetEnvironmentVariableW(L"TMP", tempDir.c_str());
+
+    if (_wcsicmp(name.c_str(), L"VRCdlpsetup.exe") == 0) {
+        runSetup(self, dir);
+        return 0;
+    }
+
+    if (argc == 2 && wcscmp(argv[1], kBgUpdateFlag) == 0) {
+        performBackgroundUpdate(dir, real, verPath, tempDir);
+        return 0;
+    }
+
+    if (!fileExists(real)) {
+        WinHandle mutex(CreateMutexW(nullptr, FALSE, kUpdateMutexName));
+        if (mutex) WaitForSingleObject(mutex.h, 30000);
+        if (!fileExists(real)) {
+            std::string latest = latestVersion();
+            if (updateYtdlp(dir, real, latest) && !latest.empty()) {
+                saveVersion(verPath, latest);
+            }
+        }
+        if (mutex) ReleaseMutex(mutex.h);
+        if (!fileExists(real)) return 1;
+    } else if (shouldCheckUpdate(verPath)) {
+        spawnBackgroundUpdate(self);
+    }
+
+    return runReal(real, cookiesPath);
+}
