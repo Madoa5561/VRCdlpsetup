@@ -11,12 +11,12 @@ VRChatのyt-dlpの問題を根本的に解決するwrapperです
 ## How to Build
 
 ```bash
-cl /std:c++17 /O2 /MT /EHsc VRCdlpsetup.cpp /link winhttp.lib crypt32.lib user32.lib
+cl /std:c++17 /O2 /MT /EHsc VRCdlpsetup.cpp /link winhttp.lib bcrypt.lib user32.lib
 ```
 
 ## How to Install
 
-[最新版ダウンロードはここから](https://github.com/Madoa5561/VRCdlpsetup/releases/tag/1.0.2)
+[最新版ダウンロードはここから](https://github.com/Madoa5561/VRCdlpsetup/releases/latest)
 VRCdlpsetup.exeをインストールしてください
 
 
